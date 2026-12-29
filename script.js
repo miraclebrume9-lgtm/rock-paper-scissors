@@ -12,3 +12,12 @@ function getComputerChoice() {
     }
 }
     
+function getHumanChoice() {
+    let human = prompt("choose rock, paper, scissors:")
+
+     
+        return human
+    
+}
+
+    
