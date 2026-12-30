@@ -20,4 +20,25 @@ function getHumanChoice() {
     
 }
 
-    
+    let humanScore = 0
+    let computerScore = 0
+
+function playRound(humanChoice, computerChoice) {
+    humanChoice = (humanChoice .toLowerCase())
+
+    if (humanChoice === computerChoice) {
+        console.log("You tie")}
+
+    else if ((humanChoice === "rock" && computerChoice === "scissors") ||
+    (humanChoice === "paper" && computerChoice === "rock") ||
+    (humanChoice === "scissors" && computerChoice === "paper")) {
+        console.log ("You win")
+          humanScore++}
+
+        else {
+            console.log("You lost")
+              computerScore++
+        } 
+            
+
+}
