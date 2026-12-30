@@ -14,11 +14,10 @@ function getComputerChoice() {
     
 function getHumanChoice() {
     let human = prompt("choose rock, paper, scissors:")
-
-     
         return human
-    
 }
+            
+function playGame(){
 
     let humanScore = 0
     let computerScore = 0
@@ -39,6 +38,24 @@ function playRound(humanChoice, computerChoice) {
             console.log("You lost")
               computerScore++
         } 
-            
-
 }
+   playRound(getHumanChoice(), getComputerChoice())
+   playRound(getHumanChoice(), getComputerChoice())
+   playRound(getHumanChoice(), getComputerChoice())
+   playRound(getHumanChoice(), getComputerChoice())
+   playRound(getHumanChoice(), getComputerChoice())
+
+   if (humanScore > computerScore) {
+       console.log("Final Result : You win!")
+   }
+
+    else if (computerScore > humanScore) {
+        console.log("Final Result : You lost!")
+    }
+
+    else {
+        console.log("Final Result : You tie!")
+    }
+}
+
+    playGame()
